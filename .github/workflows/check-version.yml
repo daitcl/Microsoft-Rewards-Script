@@ -56,7 +56,8 @@ jobs:
 
           # 用 GitHub API 查询 tag，比 docker manifest inspect 更轻量
           # 也避免登录/拉取 manifest 的开销
-          if gh api "/orgs/${OWNER}/packages/container/microsoft-rewards-script/versions" \
+          # 注意：OWNER 是个人账号，要用 /users/ 端点；/orgs/ 对个人账号会 404
+          if gh api --paginate "/users/${OWNER}/packages/container/microsoft-rewards-script/versions?per_page=100" \
                -H "Accept: application/vnd.github+json" 2>/dev/null \
              | grep -q "\"v${VERSION}\"\|:v${VERSION}\""; then
             echo "✅ 镜像 ${IMAGE}:v${VERSION} 已存在，跳过构建"
