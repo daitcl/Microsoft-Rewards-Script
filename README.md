@@ -16,7 +16,7 @@
   </a>
 </div>
 
-本项目通过 GitHub Actions 自动构建 [chiihero/Microsoft-Rewards-Script](https://github.com/chiihero/Microsoft-Rewards-Script)（`V4-china` 分支）的 Docker 镜像并推送至 GitHub Container Registry (GHCR)。镜像基于 TypeScript + Patchright(Playwright) 新架构，针对国内用户深度本地化，集成中国热搜查询源、日志中文化、PushPlus / 微信 ClawBot 推送等特性。
+本项目通过 GitHub Actions 自动构建 [chiihero/Microsoft-Rewards-Script](https://github.com/chiihero/Microsoft-Rewards-Script)（`V4-cn` 分支）的 Docker 镜像并推送至 GitHub Container Registry (GHCR)。镜像基于 TypeScript + Patchright(Playwright) 新架构，针对国内用户深度本地化，集成中国热搜查询源、日志中文化、PushPlus / 微信 ClawBot 推送等特性。
 
 > 本仓库仅用于**构建与分发镜像**，不包含任何源码修改。所有源码版权归原作者所有。
 
@@ -154,7 +154,7 @@ docker compose up -d       # 使用新镜像重建容器
 | `API_MODE`                                                | 开启控制 API                                 | `false`                  |
 | `API_TOKEN`                                               | API 鉴权令牌                                 | 空                       |
 
-完整 `CONFIG_*` 变量列表请参考[上游 README 配置参考](https://github.com/chiihero/Microsoft-Rewards-Script/tree/V4-china)。
+完整 `CONFIG_*` 变量列表请参考[上游 README 配置参考](https://github.com/chiihero/Microsoft-Rewards-Script/tree/V4-cn)。
 
 ------
 
@@ -204,7 +204,7 @@ Docker / GHCR 要求**仓库名必须小写**，因此镜像引用固定为 `mic
 
 依据 GPL v3 §6，本镜像的对应源码可在此获取：
 
-- 上游仓库：<https://github.com/chiihero/Microsoft-Rewards-Script/tree/V4-china>
+- 上游仓库：<https://github.com/chiihero/Microsoft-Rewards-Script/tree/V4-cn>
 - 精确提交：见镜像标签 `sha-<short>`（每次构建自动生成）
 - 本仓库构建脚本：`.github/workflows/build.yml`、`.github/workflows/check-version.yml`
 
@@ -216,7 +216,7 @@ Docker / GHCR 要求**仓库名必须小写**，因此镜像引用固定为 `mic
 
 | 项目     | 信息                                                         |
 | :------- | :----------------------------------------------------------- |
-| 上游仓库 | [chiihero/Microsoft-Rewards-Script](https://github.com/chiihero/Microsoft-Rewards-Script)（`V4-china` 分支） |
+| 上游仓库 | [chiihero/Microsoft-Rewards-Script](https://github.com/chiihero/Microsoft-Rewards-Script)（`V4-cn` 分支） |
 | 再上游   | [TheNetsky/Microsoft-Rewards-Script](https://github.com/TheNetsky/Microsoft-Rewards-Script)（v4 分支） |
 | 本仓库   | [daitcl/Microsoft-Rewards-Script](https://github.com/daitcl/Microsoft-Rewards-Script)（镜像构建） |
 

@@ -23,10 +23,10 @@ jobs:
 
     steps:
       - name: 仅拉取 package.json（sparse-checkout）
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: chiihero/Microsoft-Rewards-Script
-          ref: V4-china
+          ref: V4-cn
           path: source
           sparse-checkout: |
             package.json

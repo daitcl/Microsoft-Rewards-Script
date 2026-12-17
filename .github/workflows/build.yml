@@ -29,11 +29,11 @@ jobs:
       packages: write
 
     steps:
-      - name: Checkout V4-china 分支源码
-        uses: actions/checkout@v4
+      - name: Checkout V4-cn 分支源码
+        uses: actions/checkout@v5
         with:
           repository: chiihero/Microsoft-Rewards-Script
-          ref: V4-china
+          ref: V4-cn
           path: source
 
       - name: 获取源码提交短 SHA
